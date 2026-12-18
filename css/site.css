@@ -5,8 +5,6 @@
 
 /* ---------- header ------------------------------------------------------- */
 .top-actions { display: flex; align-items: center; gap: 10px; }
-.top-login { color: rgba(255, 255, 255, .72); font-size: .86rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
-.top-login:hover { color: #fff; }
 
 /* ---------- hero promise chips ------------------------------------------ */
 .promise { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 26px; padding: 0; list-style: none; }
@@ -108,7 +106,6 @@
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 720px) {
-  .top-login { display: none; }
   .value-list, .steps { grid-template-columns: minmax(0, 1fr); }
   .catrow ul { columns: 1; }
   .cat { min-height: 190px; }
