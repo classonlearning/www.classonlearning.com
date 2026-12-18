@@ -8,10 +8,10 @@
     // Paste the Calendly link here when it exists. Until then, "Book a call"
     // opens an email asking for a time.
     bookingUrl: '',
-    salesEmail: 'sales@classonlearning.com',
+    salesEmail: 'michael@classonlearning.com',
     // FormSubmit forwards each quote request to salesEmail. The first real
     // submission sends a one-time activation email to that inbox.
-    formEndpoint: 'https://formsubmit.co/ajax/sales@classonlearning.com'
+    formEndpoint: 'https://formsubmit.co/ajax/michael@classonlearning.com'
   };
 
   function mailto(subject, body) {
